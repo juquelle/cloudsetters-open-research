@@ -1,0 +1,4 @@
+[
+ {"metric":"pilot enrollment","period":"2026-Q1","unit":"people","value":"42","publisher":"Example A","url":"https://example.org/a","accessed":"2026-05-01","excerpt":"42 people enrolled."},
+ {"metric":"pilot enrollment","period":"2026-Q1","unit":"people","value":"45","publisher":"Example B","url":"https://example.org/b","accessed":"2026-05-02","excerpt":"45 people enrolled."}
+]
